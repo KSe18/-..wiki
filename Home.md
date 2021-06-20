@@ -5,6 +5,6 @@
  # Диаграмма классов:
 ![](https://github.com/KSe18/-./blob/main/Диаграммы/диаграмма%20классов.png)
 # Диаграмма компонентов:
-![](https://github.com/KSe18/-./blob/main/компоненты.jpg)
+![](https://github.com/KSe18/-./blob/main/Диаграммы/компоненты.jpg)
 # Диаграмма последовательности действий:
 ![](https://github.com/KSe18/-./blob/main/последовательности%20действий.png)
