@@ -13,3 +13,4 @@
 # Wiki документация
 [Здесь](https://github.com/KSe18/-./wiki/Проект-Информационный-ресурс-«Выбор-врача-для-записи-на-приём».)
 # Readme
+[Здесь](https://github.com/KSe18/-./blob/main/README.md)
