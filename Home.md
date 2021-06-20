@@ -8,3 +8,8 @@
 ![](https://github.com/KSe18/-./blob/main/Диаграммы/компоненты.jpg)
 # Диаграмма последовательности действий:
 ![](https://github.com/KSe18/-./blob/main/Диаграммы/последовательности%20действий.png)
+# Код:
+[Здесь](https://github.com/KSe18/-./blob/main/код.docx)
+# Wiki документация
+
+# Readme
